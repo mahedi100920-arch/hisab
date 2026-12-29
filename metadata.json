@@ -1,0 +1,6 @@
+{
+  "name": "হিসাব খাতা - HisabKhata",
+  "description": "প্রতিদিনের আয় ও ব্যয়ের হিসাব রাখা, মাসিক সারসংক্ষেপ, ১২ মাসের তুলনামূলক গ্রাফ এবং ক্যাটাগরিভিত্তিক রিপোর্ট দেখার আধুনিক ব্যক্তিগত হিসাব অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
